@@ -7,5 +7,8 @@ Aller dans son dossier AppData ::
 Naviguez jusqu'à 
 `AppData\Roaming\GIMP\2.10\scripts`
 
-Collez-y les scripts
+Collez les scripts dans le dossier script, et les plug-ins dans le dossier plug-ins.
+`AppData\Roaming\GIMP\2.10\plug-ins`
+
+
 
